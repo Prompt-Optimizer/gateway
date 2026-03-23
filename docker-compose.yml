@@ -12,6 +12,7 @@ services:
       - ./src/upstream.conf:/etc/nginx/upstream.conf
       - ./src/routes:/etc/nginx/routes
       - ./src/modules:/etc/nginx/modules
+      - ./src/utils:/etc/nginx/utils
     networks:
       prompt_optimization_net:
 
