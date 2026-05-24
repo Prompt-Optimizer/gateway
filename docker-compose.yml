@@ -13,9 +13,9 @@ services:
       - ./src/routes:/etc/nginx/routes
       - ./src/modules:/etc/nginx/modules
     networks:
-      prompt_optimization_net:
+      optimization_network:
 
 networks:
-  prompt_optimization_net:
-    name: prompt_optimization_net
+  optimization_network:
+    name: optimization_network
     external: true
